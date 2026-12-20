@@ -30,11 +30,13 @@ html = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7C6CD8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self' https://geocoding-api.open-meteo.com https://api.open-meteo.com https://freehoroscopeapi.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>Planner</title>
-<meta name="claude:search" content="A personal daily planner app. Track daily health, spending, a diary log, projects with milestones and tasks, finance holdings and regular payments, with a weekly check-in and summaries. Lavender, rounded mobile-first tracker.">
 <style>{fonts}{css}</style></head>
 <body><div class="side" id="side"></div><main class="app" id="app"></main><nav class="nav" id="nav" aria-label="Main"></nav><div class="print" id="print"></div>
 <script>{js}</script>
