@@ -1,0 +1,11 @@
+{
+  "name": "planner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal mobile-first daily planner (PWA). Build assets only.",
+  "scripts": { "build": "python3 build.py" },
+  "devDependencies": {
+    "@fontsource/nunito": "^5.0.0",
+    "@tabler/icons-webfont": "^3.0.0"
+  }
+}
